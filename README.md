@@ -30,4 +30,4 @@ The H2 database console is enabled. Access it at `http://localhost:8080/h2-conso
   - `repository`: JPA repositories
   - `entity`: JPA entities
 - `src/main/resources`: Configuration and data
-- `src/main/webapp/WEB-INF/views`: JSP view templates
+- `src/main/webapp/WEB-INF/views`: JSP view templates# tarunmethre-springboot-books-authors-crud
